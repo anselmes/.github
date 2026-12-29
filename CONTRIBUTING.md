@@ -47,7 +47,13 @@ rather than flagged in review. The rest are conventions you are expected to foll
 | Editor config  | Honour the repository's `.editorconfig`; do not reformat around it                  |
 | Signed commits | Commits are expected to be signed — see [signature verification][signing]           |
 | Sign-off       | Enforced organization-wide, web edits included — see the [sign-off policy][signoff] |
-| Licensing      | Original repositories are GPL-3.0, and contributions are accepted under those terms |
+| Licensing      | Active original repositories are GPL-3.0; contributions are accepted on those terms |
+
+Sign and sign off in one step:
+
+```shell
+git commit --gpg-sign --signoff
+```
 
 Keep a pull request to one subject, and describe what you changed and why. A change
 that alters behaviour should say how you verified it — for a workflow or an action,

@@ -7,5 +7,5 @@ contact_links:
     url: https://github.com/anselmes/.github/blob/main/CONTRIBUTING.md
     about: What the organization expects from a contribution, and what it does not promise in return.
   - name: Access requests and general questions
-    url: https://github.com/anselmes
-    about: The organization profile, including how to reach the maintainers.
+    url: https://github.com/anselmes/.github/blob/main/SUPPORT.md
+    about: Where each kind of question goes, and how to reach the maintainers.
